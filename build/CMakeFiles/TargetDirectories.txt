@@ -1,0 +1,12 @@
+/home/filliones/Downloads/Work/Robocup (SSL)/SoccerSimulator/build/CMakeFiles/soccer_simulator_lib.dir
+/home/filliones/Downloads/Work/Robocup (SSL)/SoccerSimulator/build/CMakeFiles/soccer_simulator.dir
+/home/filliones/Downloads/Work/Robocup (SSL)/SoccerSimulator/build/CMakeFiles/edit_cache.dir
+/home/filliones/Downloads/Work/Robocup (SSL)/SoccerSimulator/build/CMakeFiles/rebuild_cache.dir
+/home/filliones/Downloads/Work/Robocup (SSL)/SoccerSimulator/build/CMakeFiles/list_install_components.dir
+/home/filliones/Downloads/Work/Robocup (SSL)/SoccerSimulator/build/CMakeFiles/install.dir
+/home/filliones/Downloads/Work/Robocup (SSL)/SoccerSimulator/build/CMakeFiles/install/local.dir
+/home/filliones/Downloads/Work/Robocup (SSL)/SoccerSimulator/build/CMakeFiles/install/strip.dir
+/home/filliones/Downloads/Work/Robocup (SSL)/SoccerSimulator/build/CMakeFiles/soccer_simulator_lib_autogen_timestamp_deps.dir
+/home/filliones/Downloads/Work/Robocup (SSL)/SoccerSimulator/build/CMakeFiles/soccer_simulator_lib_autogen.dir
+/home/filliones/Downloads/Work/Robocup (SSL)/SoccerSimulator/build/CMakeFiles/soccer_simulator_autogen_timestamp_deps.dir
+/home/filliones/Downloads/Work/Robocup (SSL)/SoccerSimulator/build/CMakeFiles/soccer_simulator_autogen.dir
